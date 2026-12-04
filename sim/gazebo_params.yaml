@@ -1,0 +1,7 @@
+# Parameters of Gazebo's ROS node (gazebo_ros_init).
+# /clock is published at publish_rate [Hz]. Every ROS timer that uses sim
+# time can only fire on a /clock tick, so the default 10 Hz would cap all
+# loops (wheel bridge, TF, ...) at 10 Hz.
+gazebo:
+  ros__parameters:
+    publish_rate: 100.0
