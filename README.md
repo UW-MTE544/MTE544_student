@@ -1,28 +1,5 @@
 # MTE544 Final Exam — Mecanum Robot Navigation
 
-**Weight in the course: 35%**
-
-The final exam is an **individual project** consisting of:
-
-- **Take-home component (60% of the final exam grade):** implementation, required experiments, and a **report (maximum 3 pages)**.
-- **Oral examination (40% of the final exam grade):** a 20-minute individual examination. **Book your slot before December 10, 2026, at 5:00 PM** (see Section 5 on oral exam booking link and policy)
-
-**Important:** The oral examination includes questions about your submitted code, experiments, and report. Your take-home grade **may be reassessed** based on your ability to explain, justify, and demonstrate understanding of the submitted work.
-
-Read the entire README, including the assessment requirements, before beginning. You can also consult the slides from the December 2 lecture for the overview of the exam and expectations. For the detailed marking scheme, see [`rubrics.md`](rubrics.md).
-
-## Exam rules and support
-
-- **GenAI** usage is **not permitted** for this final exam.
-- Work **individually**. You may reuse material from your own previous labs, but you must comply with [University of Waterloo Policy 71](https://uwaterloo.ca/secretariat/policies-procedures-guidelines/policy-71).
-- **Ask questions on [Piazza](https://piazza.com/uwaterloo.ca/fall2026/mte544), not by email. All questions related to the take-home exam via email will not be answered.** Use public questions unless the question contains identifying information (e.g., your name in a screenshot) or part of your solution. Private questions without such information may be redirected to the public forum.
-- You may request a **maximum 15-minute individual meeting** with the teaching team between **December 4 and December 10**. Please request meetings at least 12 hours in advance when possible. Include all three contacts so the first available person can reply: 
-  - Pi (`tchoopoj@uwaterloo.ca`), 
-  - Jeffrey (`Jeffrey.Lee@uwaterloo.ca`),
-  - Prof. Hu (`yue.hu@uwaterloo.ca`).
-- In case of emergency with your setup, contact Ramisha Anjum (`r3anjum@uwaterloo.ca`) about access to a laptop. **Resource requests close at 12:00 PM on December 10.**
-- After **12:00 PM on December 10**, responses to questions are not guaranteed and further meetings will not be scheduled.
-
 ## 1. Project overview
 
 You will navigate a simulated **mecanum-wheeled robot** to a goal selected in RViz, through an arena containing walls, obstacles, and narrow passages. The robot uses the same general software stack as the labs: localization, A* path planning, and PID-based control.
